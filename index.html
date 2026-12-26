@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Student Management Dashboard</h1>
+        <p>Manage Student Records Easily</p>
+    </header>
+
+    <main class="container">
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2 id="formTitle">Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="studentName"
+                    placeholder="Enter student name" required>
+
+                <input type="text" id="registerNumber"
+                    placeholder="Enter register number" required>
+
+                <input type="email" id="studentEmail"
+                    placeholder="Enter email address" required>
+
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">MECH</option>
+                    <option value="CIVIL">CIVIL</option>
+                </select>
+
+                <input type="number" id="studentYear"
+                    placeholder="Enter year (1-4)"
+                    min="1" max="4" step="1" required>
+
+                <div class="form-buttons">
+                    <button type="submit" id="submitBtn">
+                        Add Student
+                    </button>
+
+                    <button type="button" id="cancelBtn"
+                        class="cancel-btn" hidden>
+                        Cancel Edit
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>Student Records</h2>
+
+            <div class="search-filter">
+                <input type="search" id="searchInput"
+                    placeholder="Search students...">
+
+                <select id="filterDepartment">
+                    <option value="">All Departments</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">MECH</option>
+                    <option value="CIVIL">CIVIL</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Register No.</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No student records found.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student Management Dashboard | Week 4 Capstone Project</p>
+        <p>Developed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
